@@ -75,9 +75,9 @@
   "devDependencies": {
     "@types/node": "^24.7.2",
     "@types/vscode": "^1.95.0",
-    "@typescript-eslint/eslint-plugin": "^8.46.1",
-    "@typescript-eslint/parser": "^8.46.1",
-    "@vscode/vsce": "^3.6.1",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "@vscode/vsce": "^4.1.1",
     "eslint": "^9.39.1",
     "typescript": "^5.9.3"
   }
